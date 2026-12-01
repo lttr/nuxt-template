@@ -26,7 +26,7 @@ Versions and behaviour last checked on 2026-11-19.
 
 | Decision                                | Detail                                                                                                                               |
 | --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
-| Nuxt 4.6 with `compatibilityVersion: 5` | Typed pages, typed `$fetch` routes, case-sensitive routing, no Nitro auto-imports (server code imports from `nuxt/server`).          |
+| Nuxt 4.7 with `compatibilityVersion: 5` | Typed pages, typed `$fetch` routes, case-sensitive routing, no Nitro auto-imports (server code imports from `nuxt/server`).          |
 | Extra flags                             | `experimental.strictRouteTypes` (a wrong API path or method is a type error) and `experimental.typescriptPlugin`.                    |
 | `postinstall: nuxt prepare`             | Types work right after install.                                                                                                      |
 | Example feature                         | A contact form covering a shared schema, a form, an API route and all three test kinds. Replace it with real features.               |
