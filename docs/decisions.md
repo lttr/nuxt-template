@@ -2,7 +2,7 @@
 
 What this app's setup chose and why. `CLAUDE.md` holds the day-to-day rules; the README explains setup.
 
-Versions and behaviour last checked on 2026-11-19.
+Versions and behaviour last checked on 2026-12-01.
 
 ## Principles
 
@@ -33,6 +33,7 @@ Versions and behaviour last checked on 2026-11-19.
 | Nitro esbuild target `esnext`           | The server runs on the pinned Node, so nothing needs downleveling, and the es2019 default warns about modern syntax in dependencies. |
 | `/api/health`                           | Uptime checks; also how the `run-app` skill knows the server is ready.                                                               |
 | `.env.example`                          | Lists every env var the app reads, each mapped to `runtimeConfig` through the `NUXT_` prefix.                                        |
+| Runtime config schemas                  | Values are declared with zod, so a missing or mistyped env var stops the server at start instead of failing on first use.            |
 
 ## Explicit imports
 
@@ -113,6 +114,5 @@ A weekly cloud routine (`.claude/routines/`) updates dependencies and adopts new
 ## Revisit when
 
 - **TypeScript 7:** once vue-tsc and typescript-eslint support it.
-- **Nuxt 5:** runtime config validation with a Standard Schema such as zod. Until then nothing validates env vars at boot.
 - **oxlint Vue template support:** the ESLint tier can go.
 - **`@nuxt/test-utils` and Vite+:** the direct `vitest` dependency can go once the duplicate-`vi` issue is fixed.
