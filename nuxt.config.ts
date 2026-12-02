@@ -23,5 +23,8 @@ export default defineNuxtConfig({
   experimental: {
     strictRouteTypes: true,
     typescriptPlugin: true,
+    // Route matcher built once, not per request. Add routes with the `pages:extend` hook;
+    // router.addRoute() throws at runtime.
+    staticRoutes: true,
   },
 })

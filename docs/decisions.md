@@ -24,16 +24,16 @@ Versions and behaviour last checked on 2026-12-01.
 
 ## Nuxt
 
-| Decision                                | Detail                                                                                                                               |
-| --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
-| Nuxt 4.7 with `compatibilityVersion: 5` | Typed pages, typed `$fetch` routes, case-sensitive routing, no Nitro auto-imports (server code imports from `nuxt/server`).          |
-| Extra flags                             | `experimental.strictRouteTypes` (a wrong API path or method is a type error) and `experimental.typescriptPlugin`.                    |
-| `postinstall: nuxt prepare`             | Types work right after install.                                                                                                      |
-| Example feature                         | A contact form covering a shared schema, a form, an API route and all three test kinds. Replace it with real features.               |
-| Nitro esbuild target `esnext`           | The server runs on the pinned Node, so nothing needs downleveling, and the es2019 default warns about modern syntax in dependencies. |
-| `/api/health`                           | Uptime checks; also how the `run-app` skill knows the server is ready.                                                               |
-| `.env.example`                          | Lists every env var the app reads, each mapped to `runtimeConfig` through the `NUXT_` prefix.                                        |
-| Runtime config schemas                  | Values are declared with zod, so a missing or mistyped env var stops the server at start instead of failing on first use.            |
+| Decision                                | Detail                                                                                                                                                                                                                                                                                    |
+| --------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Nuxt 4.7 with `compatibilityVersion: 5` | Typed pages, typed `$fetch` routes, case-sensitive routing, no Nitro auto-imports (server code imports from `nuxt/server`).                                                                                                                                                               |
+| Extra flags                             | `experimental.strictRouteTypes` (a wrong API path or method is a type error) and `experimental.typescriptPlugin`. `experimental.staticRoutes` builds the route matcher once instead of per request; add routes with the `pages:extend` hook, since `router.addRoute()` throws at runtime. |
+| `postinstall: nuxt prepare`             | Types work right after install.                                                                                                                                                                                                                                                           |
+| Example feature                         | A contact form covering a shared schema, a form, an API route and all three test kinds. Replace it with real features.                                                                                                                                                                    |
+| Nitro esbuild target `esnext`           | The server runs on the pinned Node, so nothing needs downleveling, and the es2019 default warns about modern syntax in dependencies.                                                                                                                                                      |
+| `/api/health`                           | Uptime checks; also how the `run-app` skill knows the server is ready.                                                                                                                                                                                                                    |
+| `.env.example`                          | Lists every env var the app reads, each mapped to `runtimeConfig` through the `NUXT_` prefix.                                                                                                                                                                                             |
+| Runtime config schemas                  | Values are declared with zod, so a missing or mistyped env var stops the server at start instead of failing on first use.                                                                                                                                                                 |
 
 ## Explicit imports
 
