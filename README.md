@@ -28,11 +28,11 @@ The example page has a contact form that covers the form, validation, API route 
 
 ## Checks
 
-| When                       | What runs                                                                                                                                      |
-| -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| On edit (Claude Code hook) | `vp check --fix` on the edited file                                                                                                            |
-| Pre-commit                 | `vp staged`: format and lint the staged files                                                                                                  |
-| Pre-push                   | `vp run check:all`: check, template lint, typecheck, all tests. The e2e tests build the app for production, so this also catches build errors. |
+| When                       | What runs                                                                                                                                 |
+| -------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| On edit (Claude Code hook) | `vp check --fix` on the edited file                                                                                                       |
+| Pre-commit                 | `vp staged`: format and lint the staged files                                                                                             |
+| Pre-push                   | What pre-commit skips: `lint:vue`, `typecheck`, all tests. The e2e tests build the app for production, so this also catches build errors. |
 
 E2E browser tests run in the installed Google Chrome (`channel: "chrome"`), so Playwright downloads no browsers.
 

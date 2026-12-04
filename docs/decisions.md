@@ -90,11 +90,11 @@ Basic coverage through good examples, no threshold. Agents copy what they see, s
 
 ## Gates
 
-| When                  | What                                                                      |
-| --------------------- | ------------------------------------------------------------------------- |
-| After each agent edit | `vp check --fix` on the edited file (Claude Code hook).                   |
-| Pre-commit            | `vp staged`: `vp check --fix` on staged files.                            |
-| Pre-push              | `vp run check:all`: everything, including the build inside the e2e setup. |
+| When                  | What                                                                                                  |
+| --------------------- | ----------------------------------------------------------------------------------------------------- |
+| After each agent edit | `vp check --fix` on the edited file (Claude Code hook).                                               |
+| Pre-commit            | `vp staged`: `vp check --fix` on staged files.                                                        |
+| Pre-push              | What pre-commit skips: ESLint for Vue, `nuxt typecheck` and the tests (the e2e setup builds the app). |
 
 No CI config, because every host differs; the README describes the minimal pipeline.
 

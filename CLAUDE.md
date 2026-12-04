@@ -9,7 +9,7 @@ Nuxt 4 (compatibility version 5) with Nuxt UI, on the Vite+ toolchain (`vp`). Us
 - `vp run lint:vue` runs ESLint for Vue `<template>` rules, which oxlint doesn't cover yet.
 - `vp run typecheck` runs `nuxt typecheck` (vue-tsc). This is the only check that type-checks `.vue` files.
 - `vp test` runs all tests; `vp test --project unit|nuxt|e2e` runs one project.
-- `vp run check:all` runs everything above. The pre-push hook runs it; pre-commit only formats and lints staged files.
+- `vp run check:all` runs everything above. Pre-commit runs `vp check --fix` on staged files; pre-push runs the rest (`lint:vue`, `typecheck`, tests).
 
 ## Imports
 

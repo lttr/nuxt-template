@@ -1,1 +1,1 @@
-vp run check:all
+vp run lint:vue && vp run typecheck && vp test

@@ -1,9 +1,7 @@
-// https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
   modules: ["@nuxt/ui", "@nuxt/image", "@nuxt/eslint", "@nuxt/test-utils/module"],
 
   // Own code is imported explicitly; Vue, Nuxt and module APIs stay auto-imported.
-  // Rule of thumb: no import means it comes from the framework or a module.
   imports: { scan: false },
   components: { dirs: [] },
 
@@ -23,8 +21,6 @@ export default defineNuxtConfig({
   experimental: {
     strictRouteTypes: true,
     typescriptPlugin: true,
-    // Route matcher built once, not per request. Add routes with the `pages:extend` hook;
-    // router.addRoute() throws at runtime.
     staticRoutes: true,
   },
 })
