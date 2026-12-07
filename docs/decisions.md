@@ -69,6 +69,7 @@ Add-ons live in `layers/<name>/`, which Nuxt registers automatically. Removing o
 | oxfmt               | `semi: false`, otherwise defaults.                                                                                                   |
 | oxlint              | Type-aware. `correctness`, `suspicious` and `perf` are errors, plus `no-explicit-any`. `style` and `pedantic` stay off as too noisy. |
 | ESLint, `.vue` only | Only for Vue `<template>` rules, which oxlint doesn't read. `eslint-plugin-oxlint` turns off what oxlint covers.                     |
+| Nuxt UI class lint  | `ui.eslint` (needs `eslint-plugin-better-tailwindcss`): raw palette colors and conflicting classes are errors, so the theme holds.   |
 | Typecheck           | `nuxt typecheck` (vue-tsc) covers app, server, shared, config and tests, and is the only check for `.vue` files.                     |
 | TypeScript 6        | vue-tsc and typescript-eslint don't support 7 yet.                                                                                   |
 
