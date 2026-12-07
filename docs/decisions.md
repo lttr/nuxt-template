@@ -2,7 +2,7 @@
 
 What this app's setup chose and why. `CLAUDE.md` holds the day-to-day rules; the README explains setup.
 
-Versions and behaviour last checked on 2026-12-01.
+Versions and behaviour last checked on 2026-12-07.
 
 ## Principles
 
@@ -71,7 +71,7 @@ Add-ons live in `layers/<name>/`, which Nuxt registers automatically. Removing o
 | ESLint, `.vue` only | Only for Vue `<template>` rules, which oxlint doesn't read. `eslint-plugin-oxlint` turns off what oxlint covers.                     |
 | Nuxt UI class lint  | `ui.eslint` (needs `eslint-plugin-better-tailwindcss`): raw palette colors and conflicting classes are errors, so the theme holds.   |
 | Typecheck           | `nuxt typecheck` (vue-tsc) covers app, server, shared, config and tests, and is the only check for `.vue` files.                     |
-| TypeScript 6        | vue-tsc and typescript-eslint don't support 7 yet.                                                                                   |
+| TypeScript 6        | typescript-eslint doesn't support 7 yet (vue-tsc does).                                                                              |
 
 Vue conventions that lint can't enforce live in `.claude/rules/vue.md`.
 
@@ -114,6 +114,6 @@ A weekly cloud routine (`.claude/routines/`) updates dependencies and adopts new
 
 ## Revisit when
 
-- **TypeScript 7:** once vue-tsc and typescript-eslint support it.
+- **TypeScript 7:** once typescript-eslint supports it (vue-tsc has since 3.3.8).
 - **oxlint Vue template support:** the ESLint tier can go.
 - **`@nuxt/test-utils` and Vite+:** the direct `vitest` dependency can go once the duplicate-`vi` issue is fixed.
