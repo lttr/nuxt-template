@@ -7,6 +7,9 @@ export default defineNuxtConfig({
 
   css: ["~/assets/css/main.css"],
 
+  // Lints template classes: raw palette colors (`text-gray-500`) where a semantic token exists.
+  ui: { eslint: { rules: { "no-palette-colors": "error", "no-conflicting-classes": "error" } } },
+
   future: { compatibilityVersion: 5 },
   compatibilityDate: "2026-11-19",
 
