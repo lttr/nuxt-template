@@ -2,7 +2,7 @@
 
 What this app's setup chose and why. `CLAUDE.md` holds the day-to-day rules; the README explains setup.
 
-Versions and behaviour last checked on 2026-12-07.
+Versions and behaviour last checked on 2026-12-14.
 
 ## Principles
 
