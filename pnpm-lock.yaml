@@ -237,6 +237,9 @@ importers:
       eslint:
         specifier: ^10.16.0
         version: 10.16.0(jiti@2.7.0)(supports-color@10.2.2)
+      eslint-config-prettier:
+        specifier: ^10.2.0
+        version: 10.2.0(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))
       eslint-plugin-better-tailwindcss:
         specifier: ^4.11.0
         version: 4.11.0(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))(oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.6)(@vitest/ui@5.1.2)(@volar/typescript@2.4.32(typescript@6.0.3))(esbuild@0.28.2)(happy-dom@21.0.4)(jiti@2.7.0)(playwright@1.65.1)(terser@5.51.4)(tsx@4.23.15)(typescript@6.0.3)(vue-tsc@3.4.0(typescript@6.0.3))(yaml@2.9.1)))(tailwindcss@4.3.5)(typescript@6.0.3)
@@ -4083,6 +4086,12 @@ packages:
     resolution: {integrity: sha512-JhYC+V7qEDiCDsbJcVP8fxNc62fk4+i91YLP/YvmVHlkaQ8Xo99olYN8MO5COdxl7onGlsrfZVONe5NYsZP1UA==}
     peerDependencies:
       eslint: ^9.5.0 || ^10.0.0
+
+  eslint-config-prettier@10.2.0:
+    resolution: {integrity: sha512-cHIX3FC55lfB6ZTW6Gim/z4/y5kXu+GMGvlU8TJ6QzZFMs3M4SPiUvTx1jp8F7lE/hPv0pXAB3J7AcBo/DINvA==}
+    hasBin: true
+    peerDependencies:
+      eslint: '>=7.0.0'
 
   eslint-flat-config-utils@3.2.0:
     resolution: {integrity: sha512-PHgo1X5uqIorJONLVD9BIaOSdoYFD3z/AeJljdqDPlWVRpeCYkDbK9k0AXoYVqqNJr6FEYIEr5Rm2TSktLQcHw==}
@@ -10137,6 +10146,10 @@ snapshots:
   eslint-config-flat-gitignore@2.4.0(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2)):
     dependencies:
       '@eslint/compat': 2.1.1(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))
+      eslint: 10.16.0(jiti@2.7.0)(supports-color@10.2.2)
+
+  eslint-config-prettier@10.2.0(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2)):
+    dependencies:
       eslint: 10.16.0(jiti@2.7.0)(supports-color@10.2.2)
 
   eslint-flat-config-utils@3.2.0:
